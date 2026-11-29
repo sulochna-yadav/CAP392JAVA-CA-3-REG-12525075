@@ -9,4 +9,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/sulochna-yadav/CAP392JAVA-CA-3-REG-12525075/tree/master/0344-reverse-string) |
+## Array
+|  |
+| ------- |
+| [1672-richest-customer-wealth](https://github.com/sulochna-yadav/CAP392JAVA-CA-3-REG-12525075/tree/master/1672-richest-customer-wealth) |
+## Matrix
+|  |
+| ------- |
+| [1672-richest-customer-wealth](https://github.com/sulochna-yadav/CAP392JAVA-CA-3-REG-12525075/tree/master/1672-richest-customer-wealth) |
 <!---LeetCode Topics End-->
