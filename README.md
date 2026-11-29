@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0125-valid-palindrome](https://github.com/sulochna-yadav/CAP392JAVA-CA-3-REG-12525075/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/sulochna-yadav/CAP392JAVA-CA-3-REG-12525075/tree/master/0344-reverse-string) |
+| [0709-to-lower-case](https://github.com/sulochna-yadav/CAP392JAVA-CA-3-REG-12525075/tree/master/0709-to-lower-case) |
 ## Array
 |  |
 | ------- |
