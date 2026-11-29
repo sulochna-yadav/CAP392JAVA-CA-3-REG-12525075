@@ -20,4 +20,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/sulochna-yadav/CAP392JAVA-CA-3-REG-12525075/tree/master/1672-richest-customer-wealth) |
+## Design
+|  |
+| ------- |
+| [1603-design-parking-system](https://github.com/sulochna-yadav/CAP392JAVA-CA-3-REG-12525075/tree/master/1603-design-parking-system) |
+## Simulation
+|  |
+| ------- |
+| [1603-design-parking-system](https://github.com/sulochna-yadav/CAP392JAVA-CA-3-REG-12525075/tree/master/1603-design-parking-system) |
+## Counting
+|  |
+| ------- |
+| [1603-design-parking-system](https://github.com/sulochna-yadav/CAP392JAVA-CA-3-REG-12525075/tree/master/1603-design-parking-system) |
 <!---LeetCode Topics End-->
