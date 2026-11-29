@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/sulochna-yadav/CAP392JAVA-CA-3-REG-12525075/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/sulochna-yadav/CAP392JAVA-CA-3-REG-12525075/tree/master/0014-longest-common-prefix) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sulochna-yadav/CAP392JAVA-CA-3-REG-12525075/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0303-range-sum-query-immutable](https://github.com/sulochna-yadav/CAP392JAVA-CA-3-REG-12525075/tree/master/0303-range-sum-query-immutable) |
 | [1470-shuffle-the-array](https://github.com/sulochna-yadav/CAP392JAVA-CA-3-REG-12525075/tree/master/1470-shuffle-the-array) |
 | [1672-richest-customer-wealth](https://github.com/sulochna-yadav/CAP392JAVA-CA-3-REG-12525075/tree/master/1672-richest-customer-wealth) |
 ## Matrix
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0303-range-sum-query-immutable](https://github.com/sulochna-yadav/CAP392JAVA-CA-3-REG-12525075/tree/master/0303-range-sum-query-immutable) |
 | [0933-number-of-recent-calls](https://github.com/sulochna-yadav/CAP392JAVA-CA-3-REG-12525075/tree/master/0933-number-of-recent-calls) |
 | [1603-design-parking-system](https://github.com/sulochna-yadav/CAP392JAVA-CA-3-REG-12525075/tree/master/1603-design-parking-system) |
 ## Simulation
@@ -76,4 +78,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sulochna-yadav/CAP392JAVA-CA-3-REG-12525075/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Prefix Sum
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/sulochna-yadav/CAP392JAVA-CA-3-REG-12525075/tree/master/0303-range-sum-query-immutable) |
 <!---LeetCode Topics End-->
