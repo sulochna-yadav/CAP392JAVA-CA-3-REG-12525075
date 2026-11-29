@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/sulochna-yadav/CAP392JAVA-CA-3-REG-12525075/tree/master/0001-two-sum) |
 | [1470-shuffle-the-array](https://github.com/sulochna-yadav/CAP392JAVA-CA-3-REG-12525075/tree/master/1470-shuffle-the-array) |
 | [1672-richest-customer-wealth](https://github.com/sulochna-yadav/CAP392JAVA-CA-3-REG-12525075/tree/master/1672-richest-customer-wealth) |
 ## Matrix
@@ -42,4 +43,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0933-number-of-recent-calls](https://github.com/sulochna-yadav/CAP392JAVA-CA-3-REG-12525075/tree/master/0933-number-of-recent-calls) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/sulochna-yadav/CAP392JAVA-CA-3-REG-12525075/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
