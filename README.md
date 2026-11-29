@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0155-min-stack](https://github.com/sulochna-yadav/CAP392JAVA-CA-3-REG-12525075/tree/master/0155-min-stack) |
 | [0303-range-sum-query-immutable](https://github.com/sulochna-yadav/CAP392JAVA-CA-3-REG-12525075/tree/master/0303-range-sum-query-immutable) |
+| [0707-design-linked-list](https://github.com/sulochna-yadav/CAP392JAVA-CA-3-REG-12525075/tree/master/0707-design-linked-list) |
 | [0933-number-of-recent-calls](https://github.com/sulochna-yadav/CAP392JAVA-CA-3-REG-12525075/tree/master/0933-number-of-recent-calls) |
 | [1603-design-parking-system](https://github.com/sulochna-yadav/CAP392JAVA-CA-3-REG-12525075/tree/master/1603-design-parking-system) |
 ## Simulation
@@ -87,4 +88,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/sulochna-yadav/CAP392JAVA-CA-3-REG-12525075/tree/master/0155-min-stack) |
+## Linked List
+|  |
+| ------- |
+| [0707-design-linked-list](https://github.com/sulochna-yadav/CAP392JAVA-CA-3-REG-12525075/tree/master/0707-design-linked-list) |
 <!---LeetCode Topics End-->
